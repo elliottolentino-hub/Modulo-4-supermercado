@@ -1,0 +1,29 @@
+<Page xmlns="http://schemas.nativescript.org/tns.xsd" loaded="onLoaded">
+  <ActionBar title="Supermercado" />
+  <ScrollView>
+    <StackLayout class="p-4">
+      <Label text="Pasillos y Productos del Supermercado" class="h2 font-bold mb-2" />
+
+      <Repeater items="{{ items }}">
+        <Repeater.itemTemplate>
+          <GridLayout columns="*, auto" class="p-2 border-b">
+            <Label col="0" text="{{ name + ' - $' + price }}" class="text-base" />
+            <Switch col="1" checked="{{ selected }}" checkedChange="onToggleItem" />
+          </GridLayout>
+        </Repeater.itemTemplate>
+      </Repeater>
+
+      <Label text="{{ 'Última notificación: ' + lastNotification }}" class="mt-4 text-sm" textWrap="true" />
+      <Label text="{{ 'Foto de producto: ' + lastPhotoPath }}" class="mt-1 text-sm" textWrap="true" />
+
+      <Button text="Tomar foto de producto" tap="onTakePhoto" class="btn btn-primary mt-4" />
+      <Button text="Compartir lista de compras" tap="onShareList" class="btn btn-secondary mt-2" />
+      <Button text="Probar notificación / Toast" tap="onShowToast" class="btn btn-secondary mt-2" />
+
+      <Label text="Sucursal del Supermercado (Google Maps)" class="h3 font-bold mt-6 mb-2" />
+      <GridLayout id="mapContainer" height="220" class="bg-gray-200">
+        <Label text="Mapa del Supermercado (Lat: 25.3315, Lng: -97.8139)" horizontalAlignment="center" verticalAlignment="center" textWrap="true" />
+      </GridLayout>
+    </StackLayout>
+  </ScrollView>
+</Page>
