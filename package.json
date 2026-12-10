@@ -1,0 +1,23 @@
+{
+  "name": "modulo-4-supermercado",
+  "version": "1.0.0",
+  "description": "Aplicación de supermercado en NativeScript con Redux, cámara, social-share, toast, Firebase y Google Maps",
+  "main": "app/app.ts",
+  "scripts": {
+    "test": "karma start karma.conf.js --single-run"
+  },
+  "dependencies": {
+    "@nativescript/camera": "^5.0.0",
+    "@nativescript/core": "^8.6.0",
+    "@nativescript/firebase-messaging": "^2.0.0",
+    "@nativescript/social-share": "^5.0.0",
+    "@triniwiz/nativescript-toasty": "^4.0.0",
+    "redux": "^5.0.0"
+  },
+  "devDependencies": {
+    "jasmine": "^5.0.0",
+    "karma": "^6.4.0",
+    "karma-jasmine": "^5.1.0",
+    "karma-chrome-launcher": "^3.2.0"
+  }
+}
