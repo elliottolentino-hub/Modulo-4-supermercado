@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "533913693824",
+    "project_id": "modulo-4-fab0d",
+    "storage_bucket": "modulo-4-fab0d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:533913693824:android:778b0d052e8fb75d188065",
+        "android_client_info": {
+          "package_name": "Supermercado.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEXehhAo7rzw0suuJkBBIGqC-T0WcMRgE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
